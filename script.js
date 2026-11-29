@@ -7,6 +7,74 @@
 
 const vehicles = [
               {
+        route: "/591899",
+
+        data: {
+            ccrNumber: "591899",
+            approvedDate: "26 MAR 2026",
+
+            manufacturer: "Toyota Motor Corporation",
+
+            vehicleName: "TOYOTA HILUX (GUN226) ",
+            vehicleDescription: "2.8L Pick-up 4WD 4Doors",
+
+            category: "Truck",
+            modelYear: "2027",
+            country: "THAILAND",
+
+            productionMonth: "5",
+            productionYear: "2026",
+
+            vin: "MR0HA8AV*V*******",
+
+            maxWeight: "2950 kg",
+            curbWeight: "2060 kg",
+
+            frontAxle: "1420 kg",
+            rearAxle: "1650 kg",
+
+            length: "5320 mm",
+            width: "1855 mm",
+            height: "1865 mm",
+
+            wheelbase: "3085 mm",
+
+            frontTrack: "1540 mm",
+            rearTrack: "1550 mm",
+
+            bodyType: "Chassis Frame",
+
+            passengers: "5 (Including the Driver)",
+
+            engineType: "Diesel",
+            cylinders: "4",
+            displacement: "2755 cc",
+            airIntake: "Turbo",
+
+            enginePower: "150 kW at 3200 rpm",
+
+            pollutantLimit: "Euro4",
+
+            transmission: "Automatic",
+
+            ecall: "Equipped",
+
+            serviceBrakes: "Hydraulic",
+
+            emergencyBrakes:
+                "Combined with the service brake",
+
+            vehicleClass: "Light Truck",
+
+            fuelEconomy: "13.9 km/L",
+
+            fuelRating: "Excellent",
+
+            additionalInformation:
+                "Comply with the national regulations for countries mentioned in the Annex of the list of Technical Regulations for the above model year. The seating reference point of the lowest seat exceeds 700mm from the ground. This vehicle type complies with ECE13.Length / Width / Height shown above are(is) longest / widest / highest one(s) and different in each optional feature.Regulated eCall is:only United Arab Emirates.For UAE, LED head lamp (UN-ECE149) available."
+        }
+    },
+  {
         route: "/551821",
 
         data: {
