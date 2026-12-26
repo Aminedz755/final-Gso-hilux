@@ -7,7 +7,7 @@
 
 const vehicles = [
   {
-        route: "/	574635",
+        route: "/574635",
 
         data: {
             ccrNumber: "574635",
