@@ -6,7 +6,75 @@
 // ===============================
 
 const vehicles = [
-              {
+  {
+        route: "/	574635",
+
+        data: {
+            ccrNumber: "574635",
+            approvedDate: "26 March 2026",
+
+            manufacturer: "Toyota Motor Corporation",
+
+            vehicleName: "TOYOTA LAND CRUISER (70 SERIES) (GDJ76) ",
+            vehicleDescription: "2.8L SUV 4WD 5Doors",
+
+            category: "Multipurpose Vehicle",
+            modelYear: "2026",
+            country: "JAPAN",
+
+            productionMonth: "3",
+            productionYear: "2026",
+
+            vin: "JTEER73J*T*******",
+
+            maxWeight: "3060 kg",
+            curbWeight: "2230 kg",
+
+            frontAxle: "1480 kg",
+            rearAxle: "2300 kg",
+
+            length: "4985 mm",
+            width: "1870 mm",
+            height: "2165 mm",
+
+            wheelbase: "2730 mm",
+
+            frontTrack: "1555 mm",
+            rearTrack: "1460 mm",
+
+            bodyType: "Chassis Frame",
+
+            passengers: "5 (Including the Driver)",
+
+            engineType: "Diesel",
+            cylinders: "4",
+            displacement: "2755 cc",
+            airIntake: "Turbo",
+
+            enginePower: "150 kW at 3200 rpm",
+
+            pollutantLimit: "Comply with Euro4",
+
+            transmission: "Automatic",
+
+            ecall: "Not Provided",
+
+            serviceBrakes: "Hydraulic",
+
+            emergencyBrakes:
+                "Combined with the service brake",
+
+            vehicleClass: "Light Truck",
+
+            fuelEconomy: "11.9 km/L",
+
+            fuelRating: "Very Good",
+
+            additionalInformation:
+                "Also comply with the National regulations for member countries mentioned in the Annex of the list of Technical Regulations for MV 2026MY-D5, when exporting to those countries. The seating reference point of the lowest seat exceeds 700mm from the ground.Length / Width / Height shown above are(is) longest / widest / highest one(s) and different in each optional feature.This certificate is not valid for Saudi Arabia market."
+        }
+    },
+        {
         route: "/591899",
 
         data: {
