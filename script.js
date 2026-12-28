@@ -7,6 +7,74 @@
 
 const vehicles = [
   {
+        route: "/496417",
+
+        data: {
+            ccrNumber: "496417",
+            approvedDate: "21 March 2026",
+
+            manufacturer: "RENAULT",
+
+            vehicleName: "Renault Arkana E 1.3L ",
+            vehicleDescription: "Hatchback FWD 5Doors",
+
+            category: "	Passenger Car",
+            modelYear: "2026",
+            country: "REPUBLIC OF KOREA",
+
+            productionMonth: "3",
+            productionYear: "2026",
+
+            vin: "VF1LLRMA*S*******",
+
+            maxWeight: "1860 kg",
+            curbWeight: "1345 kg",
+
+            frontAxle: "1000 kg",
+            rearAxle: "1058 kg",
+
+            length: "4568 mm",
+            width: "1802 mm",
+            height: "1571 mm",
+
+            wheelbase: "2720 mm",
+
+            frontTrack: "1562 mm",
+            rearTrack: "1584 mm",
+
+            bodyType: "Monocoque",
+
+            passengers: "5 (Including the Driver)",
+
+            engineType: "Gasoline",
+            cylinders: "4",
+            displacement: "1332 cc",
+            airIntake: "Turbo",
+
+            enginePower: "115 kW at 5500 rpm",
+
+            pollutantLimit: "Comply with Euro5",
+
+            transmission: "Automatic",
+
+            ecall: "Provided",
+
+            serviceBrakes: "Hydraulic",
+
+            emergencyBrakes:
+                "Combined with the service brake",
+
+            vehicleClass: "Passenger Car",
+
+            fuelEconomy: "17.5 km/L",
+
+            fuelRating: "Excellent",
+
+            additionalInformation:
+                "Any other information or local standards to be compiled: Also comply with the National regulations for member countries mentioned in the Annex of the list of Technical Regulations for MV 2025 MY-D3, when exporting to those countries."
+        }
+    },
+  {
         route: "/574635",
 
         data: {
